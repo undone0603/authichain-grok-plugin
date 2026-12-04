@@ -10,8 +10,8 @@ In Grok Build, open `/plugin`, search for **AuthiChain**, and install (once list
 ## What you get
 
 - **MCP server** `authichain` at `https://authichain.com/mcp/free` (Streamable HTTP, no auth).
-  Tools: `verify_record`, `scan_living_qr`, `query_provenance`, `dpp_readiness_check`,
-  `get_pricing`, and a legacy `verify` tool the skill tells Grok not to use.
+  Tools: `verify_attestation`, `verify_record`, `dpp_readiness_check`, and
+  `scan_living_qr`.
 - **Skill** `authichain-verify`: when and how to call the tools, and what a result
   does and does not mean.
 - **Command** `/authichain-verify <record JSON | QR link | demo | dpp <category>>`.

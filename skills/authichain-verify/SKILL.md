@@ -14,9 +14,9 @@ No account, API key or payment is needed.
 
 | Task | Tool |
 |---|---|
+| Check a registry-published AuthiChain attestation | `verify_attestation` |
 | Check an Ed25519 signed provenance record and its optional Polygon anchor | `verify_record` |
 | Read a stored QRON Living QR (from a `qron/r/{object_id}` link) | `scan_living_qr` |
-| Look up a published asset id, seal or QR token | `query_provenance` |
 | Score EU Digital Product Passport readiness for a product category | `dpp_readiness_check` |
 
 ## How to use
@@ -38,7 +38,6 @@ No account, API key or payment is needed.
   anything about who the signer is beyond the key. Records marked `demonstration`
   are examples, not production issuers.
 - DPP readiness scores are a self-assessment aid, not legal advice.
-- Do not call the legacy `verify` (x402) tool; use `verify_record` instead.
 
 Open-source reference verifier: https://github.com/undone0603/authichain-verify
 (npm `authichain-verify`). Record format: https://github.com/undone0603/authichain-spec
